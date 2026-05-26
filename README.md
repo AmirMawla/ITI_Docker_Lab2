@@ -21,8 +21,8 @@ This document provides a step-by-step guide to solving a series of Docker-relate
 ---
 **Image Placeholder for Problem 1**
   
-  The Same As Secode Problem But THe Difference :
-  Docker creates a dedicated folder within its own internal storage directory on your host machine (usually /var/lib/docker/volumes/ on Linux). Docker completely manages this space.
+ *** The Same As The Second Problem But The Difference :***
+  ****Docker creates a dedicated folder within its own internal storage directory on your host machine (usually /var/lib/docker/volumes/ on Linux). Docker completely manages this space.****
 ---
 
 ## Problem 2: Persistent Data with Bind Mounts
