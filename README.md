@@ -46,9 +46,9 @@ This document provides a step-by-step guide to solving a series of Docker-relate
 ![Image for step 2 Problem 2](images/p12.png)
 ![Image for step 3 Problem 2](images/p13.png)
 ![Image for step 4 Problem 2](images/p14.png)
-![Image for step 5 Problem 2](images/p15.png)
-![Image for step 6 Problem 2](images/p16.png)
-![Image for step 7 Problem 2](images/p17.png)
+![Image for step 5 Problem 2](images/p16.png)
+![Image for step 6 Problem 2](images/p17.png)
+![Image for step 7 Problem 2](images/p18.png)
 
 ---
 
